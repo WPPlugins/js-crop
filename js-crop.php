@@ -3,7 +3,7 @@
  Plugin Name:JS Crop
  Plugin URI:
  Description: Image cropping gutenberg block for WordPress
- Version: 2.5.0
+ Version: 2.5.1
  Author: Ujwol Bastakoti
  Author URI:https://ujw0l.github.io/
 Text Domain:  wp-js-crop
@@ -84,8 +84,8 @@ Text Domain:  wp-js-crop
 		register_block_type( __DIR__ . '/build',
 		array(
 			'attributes' => array(
-									"fntColor" => ["type"=>"String", "default"=>"rgba(0,0,0,1)"],
-									"bgColor" => ["type"=>"String","default"=>"rgba(255,255,255,1)"] 
+									"fntColor" => ["type"=>"string", "default"=>"rgba(0,0,0,1)"],
+									"bgColor" => ["type"=>"string","default"=>"rgba(255,255,255,1)"] 
 			),
 			"view_script" => "wpJsCrop",
 			"render_callback"=> array($this, 'jsCropBlockRender') )
